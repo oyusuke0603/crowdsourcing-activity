@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-13",
+  "updated": "2026-11-29",
   "sites": [
     {
       "id": "lancers",
@@ -7,8 +7,18 @@
       "url": "https://www.lancers.jp/",
       "rank": "ブロンズ",
       "status": "対応可能",
-      "proposals": { "total": 64, "open": 18, "selecting": 11, "ended": 22, "paused": 1, "cancelled": 12 },
-      "kinds": { "project": 44, "competition": 20 },
+      "proposals": {
+        "total": 64,
+        "open": 18,
+        "selecting": 11,
+        "ended": 22,
+        "paused": 1,
+        "cancelled": 12
+      },
+      "kinds": {
+        "project": 44,
+        "competition": 20
+      },
       "contracts_active": 0,
       "note": "記事・ライティング、ロゴ・バナー・チラシ等のデザインに提案。"
     },
@@ -18,9 +28,13 @@
       "url": "https://crowdworks.jp/",
       "rank": "評価 5.0",
       "status": "対応可能",
-      "proposals": { "total": 2, "open": 2 },
-      "contracts_active": 2,
-      "note": "ライティング案件に応募。契約中の仕事が2件進行中。"
+      "proposals": {
+        "total": 9,
+        "open": 3,
+        "ended": 4
+      },
+      "contracts_active": 4,
+      "note": "ライティング・バナー・AI画像案件に応募。契約成立が2件増え、仮払い後の納品に向けて進行中。"
     },
     {
       "id": "aicw",
@@ -32,5 +46,11 @@
       "note": "応募ボタンはなく「興味がある」を押すと先方から連絡が来る方式。AI活用・LP・台本作成などに6件押下。"
     }
   ],
-  "skills": ["Webライティング", "LP・バナー・ロゴ制作", "Excel/GAS自動化", "AI活用(Claude・Gemini)", "動画・ナレーション(VOICEVOX)"]
+  "skills": [
+    "Webライティング",
+    "LP・バナー・ロゴ制作",
+    "Excel/GAS自動化",
+    "AI活用(Claude・Gemini)",
+    "動画・ナレーション(VOICEVOX)"
+  ]
 }
