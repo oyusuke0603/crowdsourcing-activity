@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-17",
   "sites": [
     {
       "id": "lancers",
@@ -8,19 +8,19 @@
       "rank": "ブロンズ",
       "status": "対応可能",
       "proposals": {
-        "total": 82,
-        "open": 18,
-        "selecting": 10,
-        "ended": 36,
+        "total": 104,
+        "open": 11,
+        "selecting": 12,
+        "ended": 56,
         "paused": 1,
-        "cancelled": 17
+        "cancelled": 24
       },
       "kinds": {
-        "project": 53,
-        "competition": 29
+        "project": 62,
+        "competition": 42
       },
       "contracts_active": 0,
-      "note": "記事・ライティング、ロゴ・バナー・チラシ等のデザインに提案。"
+      "note": "記事・ライティング、ロゴ・バナー・チラシ・名刺・ポスター等のデザインに提案。"
     },
     {
       "id": "crowdworks",
@@ -34,7 +34,7 @@
         "ended": 4
       },
       "contracts_active": 4,
-      "note": "ライティング・バナー・AI画像案件に応募。契約成立が2件増え、仮払い後の納品に向けて進行中。"
+      "note": "ライティング・バナー・AI画像案件に応募。件数は2026-11-29時点の値です。"
     },
     {
       "id": "aicw",
@@ -43,7 +43,7 @@
       "rank": "",
       "status": "連絡待ち",
       "interested": 6,
-      "note": "応募ボタンはなく「興味がある」を押すと先方から連絡が来る方式。AI活用・LP・台本作成などに6件押下。"
+      "note": "応募ボタンはなく「興味がある」を押すと先方から連絡が来る方式。AI活用・LP・台本作成などに6件押下(2026-11-29時点)。"
     }
   ],
   "skills": [
